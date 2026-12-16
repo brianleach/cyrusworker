@@ -14,7 +14,7 @@ Thank you for your interest in contributing to CyrusWorker! This project runs [C
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 22+
 - Docker (for local development with Cloudflare Sandbox)
 - A Cloudflare Workers Paid plan ($5/month) for deployment
 - Anthropic API key

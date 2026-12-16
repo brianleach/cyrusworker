@@ -25,7 +25,7 @@ CyrusWorker runs Cyrus Community Edition (Claude Code-powered Linear agent) on C
 - `/api/*` - Internal API routes (bootstrap, status, config, repos, storage)
 
 **Sandbox Container (Dockerfile)** - Runs in Cloudflare Containers with:
-- Node.js (20 in the `cloudflare/sandbox` base image; 22 in `Dockerfile.local`), git, GitHub CLI
+- Node.js (20 in the `cloudflare/sandbox` base image; 26 in `Dockerfile.local`), git, GitHub CLI
 - Claude Code CLI (`@anthropic-ai/claude-code`)
 - Cyrus Community Edition from npm (`cyrus-ai`), pinned to an exact version in the Dockerfile
 - Working directories: `/root/.cyrus/repos`, `/root/.cyrus/worktrees`
